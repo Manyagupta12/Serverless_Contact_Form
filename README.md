@@ -188,19 +188,19 @@ Submit the contact form and verify that the data is stored successfully in Dynam
 
 ### AWS Lambda Function
 
-![Lambda Function](screenshots/lambda-function.png)
+![Lambda Function](screenshots/lambda.png)
 
 ---
 
 ### Amazon API Gateway
 
-![API Gateway](screenshots/api-gateway.png)
+![API Gateway](screenshots/API_Gateway.png)
 
 ---
 
 ### IAM Role
 
-![IAM Role](screenshots/iam-role.png)
+![IAM Role](screenshots/IAM.png)
 
 ---
 
