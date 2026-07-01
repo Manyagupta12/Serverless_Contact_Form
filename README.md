@@ -206,7 +206,7 @@ Submit the contact form and verify that the data is stored successfully in Dynam
 
 ### Amazon DynamoDB Table
 
-![DynamoDB](screenshots/dynamodb-items.png)
+![DynamoDB](screenshots/dyanmodb-items.png)
 
 ---
 
