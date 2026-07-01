@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Response Submitted</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#16A34A,#22C55E);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    background:white;
+    max-width:500px;
+    width:100%;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.check{
+    width:100px;
+    height:100px;
+    margin:auto;
+    border-radius:50%;
+    background:#22C55E;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:55px;
+}
+
+h1{
+    margin-top:20px;
+    color:#222;
+}
+
+.message{
+    background:#F0FDF4;
+    border:2px solid #22C55E;
+    border-radius:10px;
+    padding:20px;
+    margin:25px 0;
+}
+
+.message p{
+    color:#444;
+    line-height:1.8;
+}
+
+button{
+    padding:12px 25px;
+    background:#4F46E5;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3730A3;
+}
+
+a{
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="check">✓</div>
+
+<h1>Thank You!</h1>
+
+<div class="message">
+
+<p>
+<b>Your response has been submitted successfully.</b>
+</p>
+
+<p>
+Your data has been saved successfully in
+<b>Amazon DynamoDB.</b>
+</p>
+
+<p>
+Please log in to your AWS Console and check your
+<b>DynamoDB table</b> to verify the submitted record.
+</p>
+
+</div>
+
+<a href="form.html">
+<button>Submit Another Response</button>
+</a>
+
+</div>
+
+</body>
+</html>
